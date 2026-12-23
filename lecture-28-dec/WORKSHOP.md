@@ -3,7 +3,7 @@
 
 I denna workshop ska vi använda positionering, och träna på att höja användarens upplevelse med animationer och skuggor.
 
-Denna uppgift ska demonstreras för läraren under kursen. Du är ansvarig för all kod du har producerat. Var beredd på att svara på frågor om vad koden betyder, eller varför du har valt att göra på ett viss sätt.
+**Redovisning**: Denna uppgift ska demonstreras för läraren under kursen. Du är ansvarig för all kod du har producerat. Var beredd på att svara på frågor om vad koden betyder, eller varför du har valt att göra på ett viss sätt. Sedan ska du lämna in länk till ditt publika GitHub-repo på Classroom.
 
 **Uppdrag**: skapa en meny som man kan klicka på för att expandera. Menyn ska visas ovanpå sidan när den expanderas, i stället för att flytta på annat innehåll. Menyn ska innehålla flera alternativ.
 
