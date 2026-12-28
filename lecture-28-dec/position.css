@@ -1,16 +1,25 @@
+:root {
+	--bg: rgb(225, 238, 243);
+	--lightblue: rgb(140, 204, 226);
+	--border: rgb(48, 80, 168);
+}
+body {
+	background-color: var(--bg);
+}
 
 .position {
 	position: relative;
 	display: flex;
 	flex-direction: row;
 	gap: 0.3em;
-	border: 2px solid rgb(49, 49, 208);
+	border: 2px solid var(--border);
+	border-radius: 0.2em;
 	padding: 0.5em;
 
 	/* Samma som: .position section */
 	section {
-		background-color: rgb(140, 204, 226);
-		border: 1px solid rgb(49, 49, 208);
+		background-color: var(--lightblue);
+		border: 1px solid var(--border);
 		padding: 0.4em 0.6em;
 		border-radius: 0.2em;
 		text-align: center;
@@ -20,21 +29,22 @@
 		/* flex-grow flex-shrink flex-basis eller bara flex (shorthand) */
 		flex-grow: 1;
 	}
-}
 
-.move1 {
-	/* left, top, right, bottom */
-	position: relative;
-	top: 1em;
-}
+	.move1 {
+		/* left, top, right, bottom */
+		position: relative;
+		top: 1em;
+	}
 
-.move2 {
-	position: absolute;
-	top: 40px;
-	left: 60px;
-}
-.x {
-	position: absolute;
-	right: 0px;
-	top: 0px;
+	.move2 {
+		position: absolute;
+		top: 40px;
+		left: 60px;
+	}
+	.x {
+		position: absolute;
+		right: 0px;
+		top: 0px;
+		padding: 0.2em 0.4em;
+	}
 }
