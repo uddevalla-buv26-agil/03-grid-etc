@@ -164,3 +164,17 @@ body {
 	}
 }
 
+.checkbox-example {
+	border: 1px solid darkgray;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 1em;
+
+	* { border: 1px dotted gray; }
+
+	input[type="checkbox"]:checked + * {
+		background-color: pink;
+	}
+}
+
