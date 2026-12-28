@@ -3,6 +3,11 @@
 	--lightblue: rgb(140, 204, 226);
 	--border: rgb(48, 80, 168);
 }
+* {
+	/* border-box: width inkluderar padding och border */
+	box-sizing: border-box;
+}
+
 body {
 	background-color: var(--bg);
 }
@@ -87,3 +92,75 @@ body {
 		box-shadow: inset 2px 4px 6px black;
 	}
 }
+
+.animation {
+	margin-top: 2em;
+	flex-direction: column;
+	background-color: rgb(190, 224, 239);
+	transition: background-color 2.3s;
+	--width: 3em;
+
+	section {
+		background-color: var(--lightblue);
+		border: 1px solid var(--border);
+		padding: 0.4em 0.6em;
+		border-radius: 0.2em;
+		text-align: center;
+		width: var(--width);
+		/* Eftersom vi använder box-sizing:border-box inkluderas padding och border i width. */
+	}
+
+	.anim1 {
+		position: relative;
+		left: 0%;
+		transition: all 2s;
+	}
+	.anim2 {
+		transition-timing-function: linear;
+	}
+	.anim3 {
+		transition-timing-function: ease-in;
+	}
+	.anim4 {
+		transition-timing-function: ease-out;
+	}
+
+	/* .animation:hover */
+	&:hover {
+		background-color: rgb(190, 206, 239);
+
+		.anim1 {
+			left: calc(100% - var(--width));
+
+		}
+	}
+}
+
+.button-container {
+	margin-top: 2em;
+	border: 1px solid gray;
+	padding: 3em;
+	display: flex;
+	justify-content: center;
+	/* centrera knappen längs main axis (row) */
+
+	button {
+		font-size: 115%;
+		padding: 1.5em;
+		border-radius: 0.5em;
+		border: 2px solid black;
+		box-shadow: 7px 4px 4px gray,
+			inset 0px 0px 0px gray;
+		transition: all 1s;
+		transform: scale(1);
+
+		&:hover {
+			box-shadow: 3px 2px 2px gray,
+				inset 3px 3px 4px gray;
+			/* transform: scale(0.9); */
+			transform: translate(4px, 2px);
+			/* transform: rotate(45deg); */
+		}
+	}
+}
+
