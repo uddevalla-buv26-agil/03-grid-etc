@@ -7,14 +7,16 @@ body {
 	background-color: var(--bg);
 }
 
-.position {
-	position: relative;
+.layout {
 	display: flex;
 	flex-direction: row;
 	gap: 0.3em;
 	border: 2px solid var(--border);
 	border-radius: 0.2em;
 	padding: 0.5em;
+}
+.position {
+	position: relative;
 
 	/* Samma som: .position section */
 	section {
@@ -46,5 +48,42 @@ body {
 		right: 0px;
 		top: 0px;
 		padding: 0.2em 0.4em;
+	}
+}
+
+.shadows {
+	margin-top: 2em;
+	gap: 2em;
+	padding: 2em;
+	flex-wrap: wrap;
+
+	section {
+		background-color: lightgray;
+		padding: 0.6em 1.2em;
+		border: 1px solid rgb(85, 85, 85);
+		border-radius: 0.3em;
+	}
+
+	/* Ju "högre" vi lyfter ett objekt från underlaget, desto suddigare ska skuggan vara */
+	.shadow1 {
+		box-shadow: 3px 6px 2px black;
+	}
+	.shadow2 {
+		box-shadow: 6px 12px 4px black;
+	}
+	.shadow3 {
+		box-shadow: 9px 18px 6px black;
+	}
+	.shadow4 {
+		box-shadow: 0px 0px 2px 4px rgb(165, 177, 111);
+	}
+	.shadow5 {
+		box-shadow: 0px 0px 7px 4px rgb(165, 177, 111);
+	}
+	.shadow6 {
+		box-shadow: 0px 0px 7px 8px rgb(165, 177, 111);
+	}
+	.shadow7 {
+		box-shadow: inset 2px 4px 6px black;
 	}
 }
