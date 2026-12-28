@@ -1,0 +1,40 @@
+
+.position {
+	position: relative;
+	display: flex;
+	flex-direction: row;
+	gap: 0.3em;
+	border: 2px solid rgb(49, 49, 208);
+	padding: 0.5em;
+
+	/* Samma som: .position section */
+	section {
+		background-color: rgb(140, 204, 226);
+		border: 1px solid rgb(49, 49, 208);
+		padding: 0.4em 0.6em;
+		border-radius: 0.2em;
+		text-align: center;
+	}
+
+	.grow {
+		/* flex-grow flex-shrink flex-basis eller bara flex (shorthand) */
+		flex-grow: 1;
+	}
+}
+
+.move1 {
+	/* left, top, right, bottom */
+	position: relative;
+	top: 1em;
+}
+
+.move2 {
+	position: absolute;
+	top: 40px;
+	left: 60px;
+}
+.x {
+	position: absolute;
+	right: 0px;
+	top: 0px;
+}
