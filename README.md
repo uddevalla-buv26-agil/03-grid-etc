@@ -19,7 +19,18 @@ Observera att detta är en examinerande uppgift.
 
 ---
 
-**Tisdag**
+**Tisdag**: Gör följande övningar i [övningskompendiet](https://github.com/uddevalla-buv26-agil/03-grid-etc)
+
+* 5.1
+* 5.2
+* 5.3
+
+---
+
+När du hinner.
+
+* 5.4
+* 5.5
 
 
 ## Veckomål
