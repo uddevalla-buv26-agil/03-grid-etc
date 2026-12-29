@@ -24,6 +24,7 @@ Observera att detta är en examinerande uppgift.
 * 5.1
 * 5.2
 * 5.3
+* Fortsätta med Space Hack från föregående vecka
 
 ---
 
